@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import './jokes.css';
 
 export default function Jokes(){
     let [joke, setJoke] = useState({})
@@ -7,7 +8,7 @@ export default function Jokes(){
     const getNewJoke = async ()=>{
       let response =  await fetch(URL);
       let jsonRes = await response.json();
-    //   console.log(jsonRes);
+      console.log(jsonRes);
       setJoke({setup: jsonRes.setup, punchline: jsonRes.punchline});
     }
     useEffect( ()=>{
@@ -19,12 +20,13 @@ export default function Jokes(){
         }
         getFirstJoke();
     },[])
+
     return (
-        <div>
-            <h2>Jokes !</h2>
-            <h4>{joke.setup}</h4>
-            <h4>{joke.punchline}</h4>
-            <button onClick={getNewJoke}>Get new joke</button>
+        <div className="jokes">
+            <h2 style={{fontSize: "60px"}}>Jokes !</h2>
+            <p style={{ fontSize: "60px", margin: "4px"}}>😜</p>
+            <h4 style={{ fontSize: "20px" }}>{joke.punchline}</h4>
+            <button onClick={getNewJoke} style={{marginBottom:"20px"}}>Get new joke</button>
         </div>
     )
 }
