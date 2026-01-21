@@ -4,10 +4,10 @@ import './App.css'
 // import CommentForms from './CommentForms'
 // import Form from './forms'
 // import Ticket from './Ticket'
-// import LotteryTicket from './ticketLottery'
-// import LotteryTicket from './LotteryTicket'
+// import LotteryTicket from './LotterytTicket'
+import LotteryTicket from './LotteryTicket'
 // import TodoList from './TodoList'
-import TodoListArray from './TodoList-arrayofobject'
+// import TodoListArray from './TodoList-arrayofobject'
 // import LudoBoard from './LudoBoard' 
 function App() {
 
@@ -15,9 +15,9 @@ function App() {
     <>
       {/* <LudoBoard /> */}
       {/* <TodoList /> */}
-      <TodoListArray />
+      {/* <TodoListArray /> */}
       {/* <LotteryTicket /> */}
-      {/* <LotteryTicket n={4} winningSum={20}/> */}
+      <LotteryTicket n={4} winningSum={20}/>
       {/* <Form /> */}
       {/* <CommentForms /> */}
       {/* <Counter /> */}

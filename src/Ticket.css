@@ -1,0 +1,8 @@
+.ticket{
+    border: 2px solid pink;
+    border-radius: 20px;
+    width: 400px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
